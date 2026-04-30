@@ -1,0 +1,28 @@
+K 10
+svn:ignore
+V 557
+*.fmx
+FRM_afip_rec_diaria.fmb
+frm_APERTURAS.fmx
+frm_APERTURAS_modif.fmx
+frm_CARACTERISTICAS.fmx
+frm_CARACTERISTICAS_modif.fmx
+frm_CUENTAS.fmx
+frm_CUENTAS_modif.fmx
+frm_DESTINOS.fmx
+frm_ENTIDADES.fmx
+frm_ENTIDADES_modif.fmx
+frm_FRECUENCIAS.fmx
+frm_FRECUENCIAS_modif.fmx
+frm_IMPUESTOS.fmx
+frm_IMPUESTOS_modif.fmx
+frm_IND_DISTRIBUCION_ENTIDADES.fmx
+frm_IND_DISTRIBUCION_ENTIDADES_modif.fmx
+frm_LFE_ASIGNACION_PREVISTA.fmx
+frm_UNIDADES.fmx
+frm_UNIDADES_modif.fmx
+frm_energia_devengado.fmx
+frm_organismos_recaudaciones.fmx
+frm_organismos_recaudaciones_modif.fmx
+
+END

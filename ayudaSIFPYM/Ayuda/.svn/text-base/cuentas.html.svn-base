@@ -1,0 +1,15 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<link rel="stylesheet" href="style.css" type="text/css" />
+<title>CUENTAS</title>
+</head>
+<body>
+<h2>CUENTAS:</h2>
+<br />
+<p>Registra las cuentas de recaudación de impuestos intervinientes en el proceso. Todas las cuentas se asocian a un impuesto (concepto de recaudaci&oacute;n) de la tabla de Impuestos.</p><p>
+ La informaci&oacute;n ser&aacute; actualizada interactivamente desde una aplicación por personal de la DNCFP. Hay que determinar qui&eacute;n tendr&aacute; la responsabilidad de hacerlo.</p><p>
+La informaci&oacute;n esta  codificada por las columnas: N° Cuenta, seg&uacute;n se informa desde el BNA o de la AFIP), su  Descripci&oacute;n. En la columna C&oacute;digo Impuesto se registra el c&oacute;digo de impuesto (de la tabla Impuestos) al que esta asociada la cuenta.</p>
+</body>
+</html>

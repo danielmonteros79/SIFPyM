@@ -1,0 +1,22 @@
+K 10
+svn:ignore
+V 413
+seleccion_esquema_imputacion.fmx
+carga_cabecera_desag_modif.err
+carga_cabecera_desag.fmx
+carga_cabecera_desag_modif.fmx
+vinculacion_esquema_desag.fmx
+carga_imputaciones.err
+carga_imputaciones.fmx
+carga_originales.fmx
+carga_originales_modif.fmx
+carga_planilla.fmx
+carga_planilla_desag.fmx
+desa_cambio_estado.fmx
+esquema_cambio_estado.fmx
+esquema_resultado.fmx
+REALIZA_IMPUTACIONES.fmx
+SECTORES_ESQUEMA.fmx
+pruebas
+
+END

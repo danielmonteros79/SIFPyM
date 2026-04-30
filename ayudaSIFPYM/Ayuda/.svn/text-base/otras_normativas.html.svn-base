@@ -1,0 +1,15 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<link rel="stylesheet" href="style.css" type="text/css" />
+<title>OTRAS NORMATIVAS</title>
+</head>
+<body>
+<h2>OTRAS NORMATIVAS</h2>
+<br />
+<p>Registra informaci&oacute;n de normativas distintas a las Leyes Nacionales o Decretos  que reglamentan regimenes .Ejemplo de esto ser&iacute;a el C&oacute;digo Aduanero. Esta informaci&oacute;n esta disponible en la DNCFP.</p><p>
+La informaci&oacute;n ser&aacute; actualizada interactivamente desde una aplicaci&oacute;n por personal de la DNCFP.</p><p>
+La tabla codifica los distintos tipos normativas  en la columna codigo_otrasnormas con un valor num&eacute;rico y su correspondiente descripci&oacute;n en la columna de igual nombre.</p>
+</body>
+</html>

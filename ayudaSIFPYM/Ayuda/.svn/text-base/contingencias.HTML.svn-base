@@ -1,0 +1,467 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<link rel="stylesheet" href="../style.css" type="text/css" />
+<title>Contingencia</title>
+</head>
+<BR><A NAME="principio"> </A>
+<body>
+<CENTER><h2>Contingencia</h2></CENTER>
+<br />
+<p>
+      Los archivos enviados por el BNA son procesados y cargados en la base de datos  del sistema en forma automatizada. Esto se hace a través del servicio cargaBD. Además de estos archivos,  que el banco envía diariamente, la misma información es enviada en papel. En caso que, por cualquier razón, los archivos no puedan ser enviados por el BNA se debe tener un plan de contingencia para poder cargar la información directamente desde el papel a la base de datos.
+<br/> Los conceptos que se cargan actualmente en la base de datos son los siguientes:
+<br/>
+<br/>
+Una vez que se cargan los datos de las cuentas que vienen diariamente informados en el archivo saldos.xls se disparan los algoritmos que se encuentran almacenados en la base de datos para calcular todos los conceptos. Adicionalmente, la información de estos conceptos viene detallada en otras planillas enviadas por el BNA. El contenido de estas planillas también se carga en la base para cada uno de los conceptos. Esto se hace para poder comparar lo calculado por el sistema a través de los algoritmos y lo informado por el BNA.
+<br/>  
+Por todo esto, en caso de que un determinado día el BNA no pueda enviar los archivos, el plan de contingencia deberá poder realizar la carga de las cuentas, informadas en saldos.xls, para después disparar los algoritmos que calculan el resto de los conceptos y también se deberá ingresar la información de estos mismos conceptos directamente desde el papel. De esta manera, el plan de contingencia contempla el cálculo de los conceptos mediante algoritmos y la carga de la información enviada por el BNA. 
+<form method="get" name='searchform' action="../xsearch-5.2.htm">
+  <input name='keywords' type='text' size='30'>
+  <input type="submit" value="Buscar" class="button">
+</form>
+	<h3><a name="indice">&Iacute;ndice</a></h3>	
+	<ol class="categorylinks">
+	<li><A HREF="#SIG_ICONOS">Como utilizar la barra de herramientas del formulario.</A></li>
+	<li><A HREF="#REC_DIARIA">La recaudación diaria de las distintas cuentas </A></li>
+	<li><A HREF="#TRANSER_BNA">Trasferencia de Servicios (Retención por parte BNA) </A></li>
+	<li><A HREF="#TRANSER_BNA">Transferencia de Servicios (Distribución a provincias)  </A></li>
+	<li><A HREF="#FONDO_COMPE">Fondo Compensador </A>	</li>
+	<li><A HREF="#COPA_FEDERAL">Coparticipación Federal.</A></li>
+	<li><A HREF="#LFE">LFE (Ley Financiamiento Educativo).</A></li>
+	<li><A HREF="#LEYES_ESPECIALES">Leyes Especiales.</A></li>
+	<li><A HREF="#OTROS"> Otros.</A></li>
+	
+</ol >
+</div >	
+<br/>
+<br/>
+<br/>
+<h3><a name = "SIG_ICONOS"> Significado de los &iacute;conos</a></h3>
+       <A HREF="#PRINCIPIO"style="color: #449805;">VOLVER </A>
+      <p><img src="../imagenes/\cerrar.jpg" alt="cerrar"/> 
+          Se usa para salir de la ventana actual.</p>
+      <p><img src="../imagenes/\grabarCambios.jpg" alt="grabar cambios" /> 
+          Se usa para grabar los cambios realizados.</p>
+      <p>&nbsp;<img src="../imagenes/\Calcular.jpg" alt="Diferencia" /> 
+          Se usa para calcular la diferencia cuando se termino de cargar los monto en 
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+          <strong>cuentas recaudacion diaria o en LFE.</strong></p></CENTER>
+      <p>&nbsp;&nbsp;<img src="../imagenes/\fila_calc.gif" alt="Asignacion" /> 
+          &nbsp;Se usa para calcular la asignación prevista para una fecha dada
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;usuario en la solapa <Strong>LFE.</Strong></p>     
+     
+
+<!--<br/>
+Una vez que se cargan los datos de las cuentas que vienen diariamente informados en el archivo saldos.xls se disparan los algoritmos que se encuentran almacenados en la base de datos para calcular todos los conceptos. Adicionalmente, la información de estos conceptos viene detallada en otras planillas enviadas por el BNA. El contenido de estas planillas también se carga en la base para cada uno de los conceptos. Esto se hace para poder comparar lo calculado por el sistema a través de los algoritmos y lo informado por el BNA.
+<br/>   cuenta_rec_diaria.jpg
+Por todo esto, en caso de que un determinado día el BNA no pueda enviar los archivos, el plan de contingencia deberá poder realizar la carga de las cuentas, informadas en saldos.xls, para después disparar los algoritmos que calculan el resto de los conceptos y también se deberá ingresar la información de estos mismos conceptos directamente desde el papel. De esta manera, el plan de contingencia contempla el cálculo de los conceptos mediante algoritmos y la carga de la información enviada por el BNA. 
+-->
+<br>
+<br>
+<br>
+<br>
+<br>
+	<br><A NAME="REC_DIARIA"> </A>	
+	 <CENTER><h2> La recaudación diaria de las distintas cuentas</h2></CENTER>
+	 <br/> 
+	 <br/> 	 
+	 <A HREF="#PRINCIPIO"style="color: #449805;">VOLVER </A>
+	 <!--- <center><img src="contruccion_pagina.gif"/></center> -->
+	 <br/> 
+	 <br/> 	 
+	 <center><img src="../imagenes/\cuenta_rec_diaria.jpg"/></center>
+	 <br/> 
+	 <br/> 
+	 El formulario para ingresar los datos de la recaudación diaria de cuentas es el siguiente:
+	 <BR/>
+	 <BR/>	 
+	 <br/>
+	 <br/>
+	 <STRONG>Cuentas recaudación diaria:</STRONG>
+	 <br/>
+	 <br/>
+	 Se debe ingresar la fecha correspondiente. 
+	 Luego en Total Saldo debe colocarse  el total de las cuentas a cargar. 
+	 El valor a colocar en el campo Total Saldo puede obtenerse de la planilla Saldos.xls, hoja SALDOS, celda (63, B).
+	 Total Saldo es un campo de control. 
+	 A medida que se van cargando las cuentas, en el campo diferencia se irá calculando la diferencia entre lo cargado hasta el momento y el total esperado. 
+	 Si al finalizar la carga la diferencia es 0, la carga se ha realizado correctamente, en caso contrario hay un error en la carga. 
+	 Para cada cuenta, se debe ingresar el monto recaudado. 
+	 El monto correspondiente a cada cuenta puede obtenerse en la planilla Saldos.xls, en la hoja SALDOS, en las celdas (i, B), donde i = 8..59. 
+	 Todas las cuentas se cargan igual salvo algunas excepciones. 
+	 Para la carga de estas excepciones se utilizan las secciones del formulario “Financiamiento Suma Fija Ganancias” y “70% Crédito y Debito”. 
+	 <br/>
+	 <br/>
+	 <br/>
+	 <br/>
+	 <STRONG>Financiamiento Suma Fija Ganancias:</STRONG>
+	 <br/>
+	 <br/>
+	Aquí debe ingresarse para cada una de las cuentas en la columna “Monto”, el monto sin suma fija y en la columna “Suma Fija” la suma fija. 
+	El monto para cada cuenta puede obtenerse de la planilla saldos.xls, hoja SALDOS, 
+	en la celda correspondiente a cada cuenta, estas son las celdas (i, B), donde i = 13, 14, 15. 
+	La suma fija correspondiente a cada cuenta se encuentra en la planilla saldos.xls, hoja LEYES, 
+	en las celdas (i, B), donde i = 40, 41, 42. 
+	Luego, al realizar la carga, se adaptaran los datos ingresados al formato de la base de datos. 
+	La transformación es la siguiente:
+	<br/>
+	 <STRONG>MontoBD = Monto  + Suma Fija</STRONG>
+	 <br/>	 
+	<STRONG>Monto Descuento = Suma Fija</STRONG>
+	 <br/>
+	 <br/>
+	 <br/>
+	 <br/>
+	<STRONG>70% Crédito y Debito:</STRONG>
+	 <br/>
+	 <br/>	 
+	 En esta sección debe cargarse la información referente al Impuesto a Cred. Y Deb. Bancarios. 
+	 En la columna “Monto Copa” debe ingresarse el 30% de lo recaudado y en la columna “Monto Tesoro Nac.” 
+	 Se debe ingresar el 70% de lo recaudado menos la retención realizada por el Banco. 
+	 El valor correspondiente a Monto Copa puede obtenerse en la planilla Saldos.xls, hoja SALDOS, celda (58, 2) y el correspondiente a Monto Tesoro Nac. de la planilla saldos.xls, hoja LEYES, celda (43, 6). 
+	 Luego, al realizar la carga, se adaptaran los datos ingresados al formato de la base de datos. 
+	 La transformación es la siguiente:
+	 <br/>
+	 <br/>
+	 <STRONG>Monto = Monto Copa *100 / 30  (donde monto copa es el 30%).</STRONG>
+	 <br/>
+	 <br/>
+	 <STRONG>Monto Descuento = (Monto * 70 / 100) – Monto Tesoro Nac. (Donde Monto Tesoro Nac. es el 70% menos la retención realizada por el banco).</STRONG>
+	 <br/>
+	 <br/>
+	 <br/>
+	 <br/>
+     <STRONG>Cálculo autarquía:</STRONG>			
+	 <br/>
+	 <br/>
+	  Para realizar el cálculo de la autarquía es necesario que se indique 
+	  el valor del 1er porcentaje de las cuentas que en la planilla saldos.xls están desde la fila 20 a la 29, 
+	  las cuentas son: 1532/69 2582/15, 2409/57, 1760/04, 2097/04, 2411/42, 2584/11, 1837/05, 2587/30 y 2751/99. 
+	  Los valores se obtienen de la planilla saldos.xls, hoja SALDOS, celdas (i, C), donde i = 20..29.
+      Una vez cargada toda la información, al presionar el botón cargar se cargarán los datos ingresados para cada 
+	  cuenta y se dispararán los procesos almacenados de la base para calcular por algoritmo los valores correspondientes a todos los conceptos (Transferencia de servicio, 
+	  Fondo Compensador, LFE, Coparticipación Federal y Leyes Especiales
+	 <br/>
+	 <br/>
+	 <br/>
+	 <br/>  
+      <STRONG>Combustibles Liquído:</STRONG>			
+	 <br/>
+	 <br/>   
+       Las cuentas son 1978/51, 1979/84, 2413/48, 2585/24 y se encuentran en la 
+       hoja leyes de la planilla saldos.xls en las celdas (i, 2) donde i = 16...19. 
+   <br/>
+	 <br/>
+	 <br/>
+	 <br/>  
+      <STRONG>Bienes personales:</STRONG>			
+	 <br/>
+	 <br/>
+      La cuenta es 1974/39 y se encuentra en la hoja leyes de la 
+      planilla saldos.xls en la celda (24,2).
+   <br/>
+	 <br/>
+	 <br/>
+	 <br/>  
+      <STRONG>Bienes personales:</STRONG>			
+	 <br/>
+	 <br/>
+      La cuenta es 3051/51 y se encuentra en la hoja leyes de la 
+      planilla soldos.xls en la celda (45,6).
+     
+	  <br/>
+	  <br/>  
+	  <br><A NAME="TRANSER_BNA"> </A>	
+	  <CENTER><h2> Transferencia de Servicios</h2></CENTER>		
+      <A HREF="#PRINCIPIO"style="color: #449805;">VOLVER </A>
+	  <br/>
+	  <br/> 
+	  El formulario para ingresar la información de Transferencia de Servicios es el siguiente: 
+	 <BR/>
+	 <BR/>
+	 <img src="Tranferencia_servicio.gif"/>
+	 <br/>
+	 <br/>
+	 En este formulario se ingresan los datos de Transferencia de servicio para realizar la distribución a provincias como así también lo 
+	 retenido por el BNA para este concepto. 
+	 <br/>
+	 <STRONG>Los datos a ingresar son:</STRONG>
+	 <br/>
+	 <br/>
+	 <STRONG>Para la sección Distribución: </STRONG>se debe ingresar la fecha y el total a distribuir a las provincias y el total a distribuir a Tierra del fuego por separado. Luego, a los totales se le aplicaran los índices correspondientes para cargar en la base de datos los montos por provincias y apertura (Las aperturas son: Educación, POSOCO, PROSONU, Hospitales, Minoridad). El total a distribuir a provincias y a Tierra del Fuego se pueden obtener de la planilla XX ley 24049.xls, Hoja A celdas (740, G) y (742, G) respectivamente. Si se carga uno de los datos, se debe cargar el otro. Es decir, no puede cargarse solo provincias o solo Tierra del Fuego.
+	 <br/>
+	 <STRONG>Para la sección Retención BNA: </STRONG>se debe indicar la fecha y el monto retenido por el banco en concepto de transferencia de servicios para provincias y para Tierra del Fuego por separado. Los montos pueden obtenerse de la planilla Global.xls, hoja COPAR, celda (13, C) para el monto de Tierra del Fuego y celda (15, C) para el correspondiente a provincias. En este caso, es posible cargar solo uno de los conceptos. Es decir, se puede cargar solo provincias o solo Tierra del Fuego o ambos conceptos.
+	 En cuanto a las secciones Distribución y Retención BNA  puede cargarse una de las secciones o ambas.
+	 <br/>
+	 <br/>
+	 <br/>
+	 <br/>
+	  <br><A NAME="FONDO_COMPE"> </A>	
+	 <CENTER><h2> Fondo Compensador</h2></CENTER> 
+	  <A HREF="#PRINCIPIO"style="color: #449805;">VOLVER </A>
+	  <br/>
+	  <br/> 
+	  El formulario para ingresar los datos de Fondo Compensador informado por el BNA es el siguiente 
+	 <BR/>
+	 <BR/>
+	 <img src="Fondo_compensador.gif"/>
+	 <br/>
+	 <br/>
+	 El formulario para ingresar los datos de Fondo Compensador informado por el BNA es el siguiente
+	 Los datos a ingresar en este formulario son: 
+	 La fecha correspondiente a la carga que se quiere realizar. 
+	 Total cuentas 1er porcentaje, este dato viene informado en la planilla Saldos.xls, 
+	 hoja SALDOS,  en la celda (63, C). % Fondo Compensador, este dato puede obtenerse de la 
+	 planilla GLOBAL.xls, hoja COPAR, en la celda (12, D). Una vez cargados los datos necesarios,  
+	 al presionar el botón cargar, se cargarán en la base de datos los montos correspondientes 
+	 para cada provincia por el concepto de Fondo Compensador para la fecha suministrada. 
+	 Para esto, primero se calcula el total correspondiente a Fondo Compensador. 
+	 La formula para calcularlo es la siguiente:
+	 </br>
+     <strong>Total Fondo Compensador = Total Cuentas 1er Porcentaje * 0.85 * % </strong>
+	 </br>
+	 Fondo Compensador. Luego debemos calcular el monto de Fondo Compensador correspondiente a Tierra del fuego. Fondo Compensador Tierra del fuego = 0.0655021801542116* Total Fondo Compensador.
+     A continuación calculamos lo correspondiente a al resto de las provincias:
+     <strong>Fondo Compensador a Provincias sin Tierra del fuego = Total Fondo Compensador - Fondo Compensador Tierra del fuego. </strong>
+     Luego a Fondo Compensador a Provincias sin Tierra del fuego se le aplican los índices correspondientes para obtener el monto correspondiente a cada provincia y el valor Fondo Compensador Tierra del fuego  se carga directamente a Tierra del fuego sin aplicar índices     
+	 <br/>
+	 <br/>
+	 <br/>
+	 <br/>
+	  <br><A NAME="COPA_FEDERAL"> </A>	
+	 <CENTER><h2>Coparticipación Federal</h2></CENTER> 
+	  <br/> 
+	  <br/> 
+	  <A HREF="#PRINCIPIO"style="color: #449805;">VOLVER </A>
+	  <br/>
+	  <br/> 
+	  El formulario para cargar  la información de Coparticipación Federal es el siguiente:
+	 <BR/>
+	 <BR/>
+	 <img src="Copa_deferal.gif"/>
+	 <br/>
+	 <br/>
+	 <strong>Los datos a ingresar en el formulario son:	 </strong>
+	 <br/>
+	 <br/>
+	 La fecha, Monto total jurisdicciones, Monto Tierra del Fuego y Monto Ciudad Autónoma. 
+	 El Monto Total Jurisdicciones comprende  la suma de los montos de todas las provincias 
+	 y también el monto correspondiente a la cuidad autónoma de buenos aires en concepto 
+	 de Coparticipación Federal y LFE para la fecha dada. 
+	 Este valor puede obtenerse de la planilla Global.xls, hoja COPAR, celda (57, E). 
+	 El Monto Tierra del Fuego comprende la suma de los montos de CF y LFE 
+	 para Tierra del Fuego en la fecha dada. Este puede obtenerse de la planilla Global.xls, 
+	 hoja COPAR, celda (48, E). El Monto Cuidad Autónoma comprende la suma de los 
+	 montos de CF y LFE para la Ciudad Autónoma en la fecha dada. Este valor puede obtenerse de la 
+	 planilla global.xls, hoja COPAR, celda (55, E). Todos los campos son obligatorios. 
+	 Al momento de realizar la carga, al Monto Total Jurisdicciones se le restan los 
+	 montos de Tierra del fuego y de Ciudad Autónoma, al valor resultante se le aplican 
+	 los índices correspondientes para  insertar en la Base de Datos los montos por provincias y recuperos. 
+	 Los montos para Tierra del Fuego y Cuidad Autónoma se cargan directamente.   
+	 <br/>
+	 <br/>
+	 <br/>
+	 <br/>
+	 <br><A NAME="LFE"> </A>	
+	 <CENTER><h2> Ley Financiamiento Educativo</h2></CENTER> 
+	 <A HREF="#PRINCIPIO"style="color: #449805;">VOLVER </A>
+	 <br/>
+	 <br/>
+	 <BR/>
+	 <!--<center><img src="contruccion_pagina.gif"/></center>-->
+	 <strong>El formulario para cargar  la información de LFE es el siguiente:	 </strong> 
+	 <br/>
+	 <BR/>
+	 <img src="LFE.gif"/>
+	 <br/>
+	 <br/>	 
+	 <br/>
+	 <br/>	 
+	 <strong>Los datos a ingresar en el formulario son:	 </strong>
+	 <br/>
+	 <br/>
+	 La fecha y el total de LFE para esa fecha. Además, debe especificarse el monto 
+	 de recupero de LFE para las provincias de Buenos Aires, Chubut, Santa Cruz y Neuquén. 
+	 Por defecto, al abrir el formulario se cargará la asignación diaria prevista para cada provincia, 
+	 según fecha del campo Fecha (por defecto es la fecha del sistema). 
+	 En caso de ser necesario estos valores pueden editarse. 
+	 Cabe aclarar, que el monto de cada provincia de la sección Total tiene incluido el recupero, 
+	 por esta razón, si es necesario editar los valores debe tenerse esto en cuenta. 
+	 El campo Total LFE es de control y junto con el campo Diferencia 
+	 funcionan de igual manera que los del formulario “Cuentas Recaudación Diaria”. 
+	 El valor Total LFE puede obtener de la planilla GLOBAL.xls, hoja COPAR, celda (57, F). 
+	 Los valores de LFE para cada provincia, inclusive los recuperos se encuentran en la misma 
+	 planilla y hoja en las celdas (i, F) donde i = 22..48. El valor de ciudad autónoma 
+	 de Buenos aires se encuentra en la celda (55, F). 
+	 <br/>
+	 <br/>
+	 <br/>
+	 <br/> 
+	 <br><A NAME="LEYES_ESPECIALES"> </A>	
+	 <CENTER><h2> Leyes Especiales</h2></CENTER> 
+	 <A HREF="#PRINCIPIO"style="color: #449805;">VOLVER </A>
+	 <br/>
+	 <br/>
+	 <strong>El formulario para cargar  la información de Leyes Especiales es el siguiente:	 </strong>
+	 <br/>
+	 <BR/>
+	 <p><img src="../imagenes/\leyes_especiales.jpg"/> 
+	 <br/>
+	 <BR/>	 
+	 Los datos a ingresar en el formulario de leyes especiales son:
+	 <br/>
+	 <BR/>
+	 <br/>
+	 <BR/>
+	<strong>Nota :</strong>fecha, ley, monto. Según la ley que seleccione al usuario se desplegaran más campos para completar.
+	<br/>
+	<BR/>	
+	<strong>FONDO CONURBANO BONAERENSE: </strong>
+
+		Para cargar  el concepto fondo conurbano Bonaerense el usuario deberá ingresar la 
+		fecha en el formato dd/mm/yyyy y el monto. El valor monto puede obtenerse de la planilla SALDOS.XLS, 
+		hoja LEYES (37, E).
+	<br/>
+	<br/>	
+	<strong>LEY 24699 – GANANCIAS: </strong>
+		Para cargar el concepto ganancias el usuario deberá ingresar 
+		la fecha en el formato dd/mm/yyyy, el monto a distribuir a las provincias, 
+		el monto ANSES y el monto ATN. El monto a distribuir a la provincias puede obtener de 
+		la planilla Transmision 24699 Gan.xls hoja  planilla  celda  (34, C). 
+		El monto ANSES puede obtenerse de la Transmision 24699 Gan.xls hoja  planilla  
+		celda (31, C). El monto ATN puede obtenerse de la Transmision 24699 Gan.xls hoja 
+		planilla  celda (32, C).
+	<br/>
+	<br/>	
+	<strong>OBRAS DE INFRAESTRUCTURA BASICA SOCIAL (O.I.B.S.):</strong> 
+			Para cargar  el concepto obras de infraestructuras 
+			Básica Social el usuario deberá ingresar la fecha en el formato dd/mm/yyyy, 
+			y el monto. El valor monto puede obtenerse de la 
+			planilla Transmision A 40.xls, hojas Plan Pcias. celda (31, C).
+	<br/>
+	<br/>	
+	<strong> EXCEDENTE FONDO CONURBANO: </strong> 
+			 Para cargar  el concepto Excedente Fondo Conurbano 
+			 el usuario deberá ingresar la fecha en el formato dd/mm/yyyy, 
+			 y el monto. El valor monto puede obtenerse de la planilla 
+			 Transmision 24621.xls,  hoja Plan Pcias  celda (31, C).
+	<br/>
+	<br/>
+	<strong> OBRAS DE INFRAESTRUCTURA:</strong> 
+		     Para cargar  el concepto obras de infraestructura el 
+			 usuario deberá ingresar la fecha en el formato dd/mm/yyyy, 
+			 el monto a distribuir a las provincias y en caso de corresponder, 
+			 el monto correspondiente a  Fondo Conurbano Rosario.
+			 Para ingresar el  valor correspondiente a F.C.R. se debe 
+			 chequear el checkbox F.C.R. para indicar que en la fecha 
+			 a cargar existe este concepto.  
+			 El valor monto puede obtenerse de la planilla Transmision a18.xls, 
+			 hojas Trans Infraestructura celda  (31, D). 
+			 El monto para el fondo conurbano Rosario se obtiene 
+			 de la planilla Transmision a18.xls, hojas Trans Infraestructura  celda  (30, D)
+	<br/>
+	<br/>		 
+    <strong> FONAVI:</strong>  
+			 Para cargar  el concepto FONAVI el usuario deberá ingresar la fecha en 
+			 el formato dd/mm/yyyy, y el monto. El valor monto puede obtenerse de la 
+			 planilla PROVINCIAS MES AÑO.xls,  celdas donde i puede ser B…AF (39, i).
+	<br/>
+	<br/>		 
+    <strong> FONDO EDUCACTIVO:</strong>
+			 Para cargar el concepto fondo educativo  
+			 el usuario deberá ingresar la fecha en el formato dd/mm/yyyy, 
+			 el monto, el monto Teso Nac., el monto M.G.C.Bs.As. (CABA). 
+			 El monto a distribuir a la provincias puede obtener de la planilla 
+			 Transmision a 3 y 4.xls hoja  Plan celda  (33, C). El monto 
+			 Teso Nac puede obtenerse de la Transmision a 3 y 4.xls hoja  
+			 Plan celda (8, C). el monto M.G.C.Bs.As. (CABA) puede obtenerse de la 
+			 Transmision a 3 y 4.xls hoja  Plan celda (32, C). 
+
+	<br/>
+	<br/>		 
+    <strong> SISTEMA GLOBAL ART 5:</strong>
+			 Para cargar  el concepto Sistema Global  el usuario deberá ingresar 
+			 la fecha en el formato dd/mm/yyyy, y el monto. El valor monto  a distribuir 
+			 a las provincias y municipios puede obtenerse de la planilla 
+			 Transmision a 5.xls,  hoja Plan Pcias  celda (36, M),  
+			 el monto a distribuir a SISTEMA NACIONAL DE SEGURIDAD SOCIAL 
+			 puede obtenerse de la planilla  Transmision a 5.xls,  
+			 hoja Plan Pcias  celda (11, L).
+	<br/>
+	<br/>		 
+    <strong> MONOTRIBUTO:</strong>
+			 Para cargar  el concepto monotributo  el usuario deberá ingresar 
+			 la fecha en el formato dd/mm/yyyy, y el monto. El valor monto  a 
+			 distribuir a las provincias puede obtenerse de la planilla 
+			 Transmision 25067 Peq Contrib .xls,  hoja Plan celda (33, C),  
+			 el monto a distribuir al A.N.S.E.S puede obtenerse de la planilla  
+			 Transmision 25067 Peq Contrib .xls,  hoja Plan celda (8, C). 
+	<br/>
+	<br/>		 
+    <strong> BIENES PERSONALES:</strong>
+			 Para cargar el concepto bienes personales  el usuario deberá 
+			 ingresar la fecha en el formato dd/mm/yyyy, el monto total, el monto 
+			 Fondo ATN, el monto Tesoro Nacional (separado en dos: HACIENDA Y C. SUP.JUS.).  
+			 El monto total se puede obtener de la planilla transmision Bs Personales.xls hoja  
+			 Planilla celda  (37,D). El monto Fondo ATN  puede obtenerse de la planilla 
+			 transmision Bs Personales.xls hoja  Planilla celda (36, D). El monto HACIENDA 
+			 puede obtenerse de la planilla transmision Bs Personales.xls hoja  
+			 Planilla celda (34, D). El monto C. SUP.JUS. puede obtenerse de la 
+			 planilla transmision Bs Personales.xls hoja  Planilla celda (35, D).
+	<br/>
+	<br/>		 
+    <strong> LEY 23966 ART 30:</strong>
+			 Para cargar el concepto 23966 Art 30  el usuario deberá 
+			 ingresar la fecha en el formato dd/mm/yyyy, el monto total  
+			 y el monto ley 24699. El monto total a distribuir a provincias
+			 y municipios se puede obtener de la planilla Transmision a30.xls  
+			 hoja  Planilla celda  (36, E), el monto ley 24699 puede obtener de 
+			 la misma planilla y hoja en la celda (11, E).
+	<br/>
+	<br/>		 
+    <strong> ORGANISMOS VIALIDAD</strong>
+			 Para cargar el concepto Organismo Vialidad el usuario deberá ingresar 
+			 la fecha en el formato dd/mm/yyyy, el monto total y el monto correspondiente
+			 a Tesoro Nacional que viene desagregado en 4 montos. El monto total se obtiene
+			 de la planilla Transmision a18.xls, hoja Trans  Vialidad celda (30, K). 
+			 El monto Tesoro Nacional se obtiene de la planilla Transmision a18.xls, 
+			 hoja Trans  Vialidad desagregado en las celdas (11, C), (12, C),  (13, C) y (14, C).
+
+	 <!--<center><img src="contruccion_pagina.gif"/></center>-->
+	<br/>
+	<br/>
+	<br/>
+	<br/> 
+	<br><A NAME="OTROS"> </A>	
+	<CENTER><h2> Otros Conceptos</h2></CENTER> 
+	<A HREF="#PRINCIPIO"style="color: #449805;">VOLVER </A>
+	<br/>
+	<br/>
+	<br/>
+	<br/>
+	<strong>El formulario para cargar  la información de Sistema Nacional de Seguridad Social 
+			correspondiente a la Masa Bruta, Fondo ATN correspondiente a la Masa Neta y Tesoro 
+			Nacional correspondiente a Créditos y debitos en cuenta corriente es el siguiente: </strong>
+	<br/>
+	<BR/>
+	<p><img src="../imagenes/\otros_concepto.jpg"/> 
+	<br/>
+	<BR/>
+	<br/>
+	<BR/> 
+		Los datos a ingresar en el formulario son:
+	<br>	
+	<br>
+		La fecha en y el monto de uno o más de los 
+		conceptos que se quieren cargar. El monto correspondiente a Sistema Nacional de 
+		Seguridad Social puede obtenerse de la planilla  saldos.xls, 
+		hoja Leyes, celada (40, G). 
+		El correspondiente a Fondo ATN de la 
+		planilla global.xls celda (19, I). Y finalmente,  
+		el de Tesoro Nacional de la planilla saldos.xls, 
+		hoja Leyes, celda (43, 6).  
+ </p>
+</body>
+</html>

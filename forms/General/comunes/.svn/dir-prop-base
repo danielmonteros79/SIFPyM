@@ -1,0 +1,12 @@
+K 10
+svn:ignore
+V 126
+FRM_PROVINCIAS_MODIF.fmx
+FRM_ANIOS.fmx
+FRM_PROVINCIAS.fmx
+FRM_MESES.fmx
+frm_meses_modif.fmx
+FRM_AREAS.fmx
+FRM_AREAS_MODIF.fmx
+
+END

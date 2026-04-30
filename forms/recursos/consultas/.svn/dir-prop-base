@@ -1,0 +1,13 @@
+K 10
+svn:ignore
+V 100
+PRUEBA
+06-04-2009.fmx
+BOLETIN.fmx
+CONSULTA.fmx
+FRM_BOLETIN.fmx
+FRM_forms.fmx
+FRM_reportes.fmx
+*.fmx
+
+END

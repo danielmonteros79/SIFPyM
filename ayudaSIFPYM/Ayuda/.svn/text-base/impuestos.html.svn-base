@@ -1,0 +1,16 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<link rel="stylesheet" href="style.css" type="text/css" />
+<title>IMPUESTOS</title>
+</head>
+<body>
+<h2>IMPUESTOS:</h2>
+<br />
+<p>Registra todos los impuestos nacionales.</p><p>
+La informaci&oacute;n esta disponible en la DNCFP.</p><p>
+La informaci&oacute;n esta representada por un c&oacute;digo de impuesto, su descripci&oacute;n, organismo y recurso.</p><p>
+La informaci&oacute;n ser&aacute; actualizada interactivamente desde una aplicaci&oacute;n por personal de la DNCFP. Hay que determinar qui&eacute;n tendr&aacute; la responsabilidad de hacerlo.</p><p>Los impuestos son registrados con un C&oacute;digo Impuesto, y su  Descripci&oacute;n. La columna organismo registra a que entidad recaudadora corresponde el tributo. La columna recurso registra el tipo de recurso tributario.</p>
+</body>
+</html>

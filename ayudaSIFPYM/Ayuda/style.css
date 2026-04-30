@@ -1,0 +1,26 @@
+#menu ol {
+list -style - type : none ;
+margin : 0px;
+padding : 0px;
+width : 200 px;
+font - family :  "Times New Roman", Geneva, Lucida Sans Unicode, Lucida Sans, Lucida Grande, Verdana ;
+font - size : 11 pt;
+}
+
+h2, h3, h4, h5, h6 {
+	font-family: Verdana;
+	font-weight: bold;
+	background: #51B906;
+	text - indent : 0 px;
+	margin-left: 0pt; 
+}
+
+body {
+	background-color: #ffffff;
+	font-family: Verdana, Georgia, "Times New Roman", Times, sans-serif;
+	color: black;
+	padding-left: 16%;
+	padding-right: 15%;
+	margin-left:0.0pt;
+	text-indent:0cm
+	}

@@ -1,0 +1,12 @@
+K 10
+svn:ignore
+V 118
+frm_ccf.fmx
+frm_energia_devengado.fmb
+frm_energia_devengado_modif.fmb
+frm_ffs.fmx
+frm_internet.fmx
+modelos
+sqlnet.log
+
+END

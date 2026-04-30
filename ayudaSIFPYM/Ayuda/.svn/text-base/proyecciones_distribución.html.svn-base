@@ -1,0 +1,76 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<link rel="stylesheet" href="style.css" type="text/css" />
+<title>Distribución de Proyecciones</title>
+</head>
+<body>
+
+<center><h1>Distribución de Proyecciones</h1></center>
+<p> Esta pantalla permite seleccionar una proyección(mensual, abierta o cerrada) y realizar la distribución de la misma.
+</p>
+<IMG SRC="../imagenes/proyecciones_distribucion.jpg" WIDTH="616" HEIGHT="305" BORDER="0" ALT="Pantalla principal de Distribución de Proyecciones" ALIGN="center"><br><small>Pantalla principal de Distribución de Proyecciones</small>
+
+<h3><a name="indice">&Iacute;ndice</a></h3>
+<ol class="categorylinks">
+  <li><a href="#icono">Significado de los &iacute;conos</a></li>
+  <li><a href="#alta">Realizar la distribución de proyecciones</a></li> 
+  <li><a href="#consultas">Realizar consultas</a></li>
+  <li><a href="#salir">Para salir de SIFPYM</a></li>
+</ol >
+</div >
+<br />
+
+<h3><a name = "icono">1. Significado de los &iacute;conos</a></h3>
+<p><img src="../imagenes/\nuevoRegistro.jpg" alt="nuevo registro" /> 
+si estamos frente a una tabla de datos, este &iacute;cono clickeado nos dar&aacute; la posibilidad de cargar una nueva fila a la tabla. Sin embargo, si estamos visualizando una solapa de una tabla relacionada ( o a relacionar ), el &iacute;cono clickeado nos dar&aacute; la posibilidad de agregar una nueva relaci&oacute;n con otra fila de una tabla ya existente. Este procedimiento normalmente es llamado "alta".</p>
+<p><img src="../imagenes/\borrarRegistro.jpg" alt="borrar registro" /> 
+se usa para borrar toda la fila que este seleccionada en la tabla. Si bien una fila puede estar relacionada con otra fila de otra tabla, el sistema no siempre provee funcionalidades que permitan eliminar la relaci&oacute;n mencionada. Este procedimiento normalmente es llamado "baja". </p>
+<p><img src="../imagenes/\imprimir.jpg" alt="imprimir"/> 
+se usa para imprimir en diferentes tipos de formato o mandar por mail.</p>
+<p><img src="../imagenes/\cerrar.jpg" alt="cerrar"/> 
+se usa para salir de la ventana actual.</p>
+<p><img src="../imagenes/\grabarCambios.jpg" alt="grabar cambios" /> 
+se usa para grabar los cambios realizados.</p>
+<p><img src="../imagenes/\editar.jpg" alt="editar" />
+se usa para editar la fila que esta a la misma altura que el bot&oacute;n Editar. Notar que para las filas vac&iacute;as esta opci&oacute;n no esta disponible, raz&oacuten por la c&uacute;al el bot&oacute;n editar aparece inhabilitado. Este procedimiento normalmente es llamado "modificaci&oacute;n". </p>
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+<h3><a name = "alta">2. Realizar la distribución de proyecciones</a></h3>
+<p>Para realizar la proyección se selecciona una la fila correspondiente a la proyección que se quiere distribuir y se presiona el botón <IMG SRC="../imagenes/proyecciones_distrib_btn.jpg" ALT="Botón de distribución">.  Se visualizará el cartel de confirmación de la operación y al aceptar se realiza el proceso.</p>
+<p>
+Si la proyección seleccionada para distribuir es del tipo Cerrada, se le debe pedir al usuario que seleccione con que proyección abierta quiere abrir la distribución seleccionandola de la pantalla:
+</p>
+<IMG SRC="../imagenes/proyecciones_distrib_cerradas.jpg" BORDER="0" ALT="Pantalla de selección de distribución"><br><small>Pantalla de selección de distribución para proyecciones cerradas</small>
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+
+<h3><a name = "consultas">3. Para realizar consultas</a></h3>
+<img src="../imagenes/\consulta.jpg" alt="consulta" /> 
+<p>Para hacer una consulta hay que hacer click en "Modo Consulta" y luego dentro de cualquier fila escribir el valor por el cu&aacute;l se desea buscar, notar que no solo podemos buscar por valor exacto, si no que tambi&eacute;n podemos buscar valores: "empezados con", "terminados con", etc. Esto es gracias a los s&iacute;mbolos especiales, llamados comodines. Y por &uacute;ltimo, para efectuar la consulta nos resta clickear en "Ejecutar Consulta". Y en caso de querer salir del modo consulta hay que hacer click en "Salir Consulta". Ejemplos:</p>
+<ul>
+<li>'L_S': Toda fila que comience con 'L', seguido por otro car&aacute;cter y termine con 'S'.</li>
+<li>'UNI%': Todas las filas que comienzan con 'UNI'.</li>
+<li>'%CIA': Todas las filas que terminan con 'CIA'.</li>
+<li>'%AN%': Todas las filas que contienen el patr&oacute;n 'AN' en cualquier lado.</li>
+<li>'_AN%': Todas las filas que empiezan con un car&aacute;cter siguen con 'AN' y terminan con una secuencia de caracteres.</li>
+</ul>
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+
+
+<h3><a name = "salir">4. Salir del m&oacute;dulo</a></h3>
+<p>Para salir hay que cerrar cada una de las ventanas abiertas del sistema, haciendo click en el &iacute;cono cerrar <img src="../imagenes/\cerrar.jpg" alt="cerrar" /> por cada ventana, luego se ver&aacute; la imagen inicial del SIFPYM, por &uacute;ltimo hay que clickear el bot&oacute;n salir <img src="../imagenes/\botonSalir.jpg" alt="salir" /> ubicado en la parte inferior y esperar unos segundos que el sistema se cierre.</p>
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+</body>
+</html>

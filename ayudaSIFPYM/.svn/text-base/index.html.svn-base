@@ -1,0 +1,139 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<link rel="stylesheet" href="style.css" type="text/css" />
+<title>Ayuda de SIFPYM</title>
+</head>
+<body>
+<center>
+<img src="imagenes\logo.jpg" alt="banner" /></center>
+<br />
+<center><h1>Manual de Ayuda de SIFPYM</h1></center>
+<h4 style= "text-align:justify; background: #99CCCC; margin-left: 40pt;" >En este manual de ayuda se encuentran las instrucciones para usar el SIFPYM (Sistema Integrado Financiero Provincial y Municipal).</h4>
+
+<form method="get" name='searchform' action="xsearch-5.2.htm">
+  <input name='keywords' type='text' size='30'>
+  <input type="submit" value="Buscar" class="button">
+</form>
+ 
+<h3><a name="indice">&Iacute;ndice</a></h3> 
+<ol class="categorylinks"> 
+  <li><a href="#iniciar">Para iniciar el SIFPYM</a></li> 
+  <li><a href="#loguearse">Para loguearse al SIFPYM</a></li> 
+  <li><a href="#icono">Significado de los &iacute;conos</a></li> 
+  <li><a href="#verBorrados">Para ver registros borrados</a></li> 
+  <li><a href="#consultas">Para realizar consultas</a></li> 
+  <li><a href="#ordenar">Para ordenar columnas</a></li> 
+  <li><a href="#relacion">Para crear (dar de alta) una relaci&oacute;n</a></li> 
+  <li><a href="#salirSIFPYM">Para salir de SIFPYM</a></li> 
+  <li><a href="#tablas">Referencia de tablas</a></li> 
+<ul > 
+  <li><a href="Ayuda/adhesion_leyes.html">Adhesion a Leyes</a></li> 
+  <li><a href="Ayuda/aperturas.html">Aperturas</a></li> 
+  <li><a href="Ayuda/ciudades.html">Ciudades</a></li> 
+  <li><a href="Ayuda/condiciones.html">Condiciones</a></li> 
+  <li><a href="Ayuda/cuentas.html">Cuentas</a></li> 
+  <li><a href="Ayuda/decretos.html">Decretos</a></li> 
+  <li><a href="Ayuda/entidades.html">Entidades</a></li> 
+  <li><a href="Ayuda/impuestos.html">Impuestos</a></li> 
+  <li><a href="Ayuda/indice_de_distribucion_a_entidades.html">Indice de Distribucion a Entidades</a></li> 
+  <li><a href="Ayuda/municipios.html">Municipios</a></li> 
+  <li><a href="Ayuda/objetivos.html">Objetivos</a></li> 
+  <li><a href="Ayuda/leyes.html">Leyes</a></li> 
+  <li><a href="Ayuda/otras_normativas.html">Otras Normativas</a></li> 
+  <li><a href="Ayuda/organismo_de_recaudacion.html">Organismo de Recaudacion</a></li> 
+  <li><a href="Ayuda/unidades.html">Unidades</a></li> 
+  <li><a href="Ayuda/tipos_de_vigencias.html">Tipos de Vigencias</a></li> 
+  <li><a href="Ayuda/tipos_de_otras_normativas.html">Tipos de Otras Normativas</a></li> 
+  <li><a href="Ayuda/tipos_de_recursos.html">Tipos de Recursos</a></li> 
+  <li><a href="Ayuda/tipos_de_municipios.html">Tipos de Municipios</a></li> 
+  <li><a href="Ayuda/tipos_de_ley.html">Tipos de Ley</a></li> 
+  <li><a href="Ayuda/tipos_de_decretos.html">Tipos de Decretos</a></li> 
+  <li><a href="Ayuda/regimenes.html">Regimenes</a></li> 
+  <li><a href="Ayuda/provincias.html">Provincias</a></li> 
+  <li><a href="Ayuda/participes_leyes.html">Participes Leyes</a></li> 
+  <li><a href="Ayuda/departamentos.html">Departamentos</a></li> 
+</ul > 
+<li><a href="#recursos">Recursos</a></li>
+<ul > 
+  <li><a href="Ayuda/consultas.html">Consultas</a></li> 
+  <li><a href="Ayuda/reportes.html">Reportes</a></li> 
+  <li><a href="Ayuda/contingencias.html">Contingencias</a></li> 
+  </ul >
+</ol >
+</div >
+<br />
+<h3><a name = "iniciar">1. Para iniciar el SIFPYM</a></h3>
+<p>Para iniciar el SIFPYM, hay que hacer doble click en el &iacute;cono <img src="imagenes\icono.jpg" alt="icono" /> que deber&iacute;a encontrarse sobre la pantalla de escritorio, en caso de no ser esta la situaci&oacute;n hay que proceder a abrir el navegador Internet Explorer <img src="imagenes\internetexplorer.jpg" alt="internet explorer" /> y escribir la direcci&oacute;n web <a href="http://radamel.relprov.mecon.ar/forms/frmservlet?config=forms_tes" style="color: #449805;">http://radamel.relprov.mecon.ar/forms/frmservlet?config=forms_tes</a>, luego apretar la tecla enter para cargar el sistema.</p>
+<img src="imagenes\inicial.jpg" alt="imagen inicial" />
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+<h3><a name = "loguearse">2. Para loguearse al SIFPYM</a></h3>
+<p>Para loguearse al SIFPYM, deber&aacute; ingresar el Usuario y la Contrase&ntilde;a, que son los mismos que se usan para loguearse a el sistema operativo Windows luego de encendida la computadora. Por ende deberi&aacute;n ser conocidos por el usuario. Luego de llenadas las dos filas se deber&aacute; hacer click en el bot&oacute;n aceptar. En caso de haber sido mal ingresada la fila Usuario o Contrase&ntilde;a el sistema solicitar&aacute; el reingreso de la fila mencionada.</p>
+<img src="imagenes\logueo.jpg" alt="logueo" />
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+<h3><a name = "icono">3. Significado de los &iacute;conos</a></h3>
+<p><img src="imagenes\nuevoRegistro.jpg" alt="nuevo registro" /> 
+si estamos frente a una tabla de datos, este &iacute;cono clickeado nos dar&aacute; la posibilidad de cargar una nueva fila a la tabla. Sin embargo, si estamos visualizando una solapa de una tabla relacionada ( o a relacionar ), el &iacute;cono clickeado nos dar&aacute; la posibilidad de agregar una nueva relaci&oacute;n con otra fila de una tabla ya existente. Este procedimiento normalmente es llamado "alta".</p>
+<p><img src="imagenes\borrarRegistro.jpg" alt="borrar registro" /> 
+se usa para borrar toda la fila que este seleccionada en la tabla. Si bien una fila puede estar relacionada con otra fila de otra tabla, el sistema "no" provee funcionalidades que permitan eliminar la relaci&oacute;n mencionada. Este procedimiento normalmente es llamado "baja". </p>
+<p><img src="imagenes\imprimir.jpg" alt="imprimir" /> 
+se usa para imprimir en diferentes tipos de formato o mandar por mail.</p>
+<p><img src="imagenes\cerrar.jpg" alt="cerrar" /> 
+se usa para salir de la ventana actual.</p>
+<p><img src="imagenes\grabarCambios.jpg" alt="grabar cambios" /> 
+se usa para grabar los cambios realizados.</p>
+<p><img src="imagenes\editar.jpg" alt="editar" />
+se usa para editar la fila que esta a la misma altura que el bot&oacute;n Editar. Notar que para las filas vac&iacute;as esta opci&oacute;n no esta disponible, raz&oacuten por la c&uacute;al el bot&oacute;n editar aparece inhabilitado. Este procedimiento normalmente es llamado "modificaci&oacute;n". </p>
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+<h3><a name = "verBorrados">4. Para ver y ocultar borrados</a></h3>
+<p><img src="imagenes\verBorrados.jpg" alt="ver borrados" />
+tildando la casilla "ver borrados" como muestra la imagen, se pueden visualizar los registros borrados. Y a la inversa, destildando la casilla "ver borrados" se pueden ocultar los borrados.</p>
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+<h3><a name = "consultas">5. Para realizar consultas</a></h3>
+<img src="imagenes\consulta.jpg" alt="consulta" /> 
+<p>Para hacer una consulta hay que hacer click en "Modo Consulta" y luego dentro de cualquier fila escribir el valor por el cu&aacute;l se desea buscar, notar que no solo podemos buscar por valor exacto, si no que tambi&eacute;n podemos buscar valores: "empezados con", "terminados con", etc. Esto es gracias a los s&iacute;mbolos especiales, llamados comodines. Y por &uacute;ltimo, para efectuar la consulta nos resta clickear en "Ejecutar Consulta". Y en caso de querer salir del modo consulta hay que hacer click en "Salir Consulta". Ejemplos:</p>
+<ul>
+<li>'L_S': Toda fila que comience con 'L', seguido por otro car&aacute;cter y termine con 'S'.</li>
+<li>'UNI%': Todas las filas que comienzan con 'UNI'.</li>
+<li>'%CIA': Todas las filas que terminan con 'CIA'.</li>
+<li>'%AN%': Todas las filas que contienen el patr&oacute;n 'AN' en cualquier lado.</li>
+<li>'_AN%': Todas las filas que empiezan con un car&aacute;cter siguen con 'AN' y terminan con una secuencia de caracteres.</li>
+</ul>
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+<h3><a name = "ordenar">6. Para ordenar columnas</a></h3>
+<p>Para ordenar hay que hacer click en el &iacute;cono de la flecha <img src="imagenes\ordenar.jpg" alt="ordenar" /></p><p>Notar que si clickeamos nuevamente, altera el orden de descendente a ascendente, o viceversa.
+</p>
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+<h3><a name = "relacion">7. Para crear (dar de alta) una relaci&oacute;n</a></h3>
+<p>Por ejemplo si se quiere relacionar una ley con un decreto, hay que visualizar la tabla ley, haciendo click en ley que esta dentro del submen&uacute; de tablas generales que a su vez esta dentro del men&uacute; de normativas del men&uacute; principal. Luego hay que agregar una ley al sistema haciendo click en agregar <img src="imagenes\nuevoRegistro.jpg" alt="nuevo registro" /> o clickear en editar <img src="imagenes\editar.jpg" alt="editar" /> para editar una ya existente, de esta manera visualizaremos las filas con la informaci&oacute;n que compone la ley y en la parte inferior las solapas con el nombre de las diferentes tablas con las cuales podemos vincular a la ley. Luego tendremos que clickear en la solapa con el nombre de la tabla con la cu&aacute;l queremos relacionar a la ley, clickear en el &iacute;cono agregar <img src="imagenes\nuevoRegistro.jpg" alt="nuevo registro" /> y en el listado que aparece clickear seleccionando el decreto elegico, clickear en ok <img src="imagenes\ok.jpg" alt="ok" /> y por &uacute;ltimo hacer click en guardar <img src="imagenes\grabarCambios.jpg" alt="grabar cambios" />.</p>
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+<h3><a name = "salirSIFPYM">8. Para salir del SIFPYM</a></h3>
+<p>Para salir hay que cerrar cada una de las ventanas abiertas del sistema, haciendo click en el &iacute;cono cerrar <img src="imagenes\cerrar.jpg" alt="cerrar" /> por cada ventana, luego se ver&aacute; la imagen inicial del SIFPYM, por &uacute;ltimo hay que clickear el bot&oacute;n salir <img src="imagenes\botonSalir.jpg" alt="salir" /> ubicado en la parte inferior y esperar unos segundos que el sistema se cierre.</p>
+<br />
+<a href= "#indice" style="color: #449805;">volver</a>
+<br />
+
+</body>
+</html>

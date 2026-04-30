@@ -1,0 +1,13 @@
+K 10
+svn:ignore
+V 190
+frm_CIUDADES.fmx
+frm_TIPOS_MUNICIPIOS_modif.fmx
+frm_MUNICIPIOS_modif.fmx
+frm_MUNICIPIOS.fmx
+frm_DEPARTAMENTOS_modif.fmx
+frm_DEPARTAMENTOS.fmx
+frm_CIUDADES_modif.fmx
+frm_TIPOS_MUNICIPIOS.fmx
+
+END
